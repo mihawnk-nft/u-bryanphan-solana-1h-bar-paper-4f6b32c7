@@ -21,7 +21,7 @@ No real funds are traded.
    at or below -3%, a broad downtrend: rotate to cash and lose less than
    buy-and-hold) to 96% (median score at or above +1%).
 4. **Fee-aware resizing** — positions move toward equal target weights only
-   when drift exceeds 2% of equity; buys that accompany sells are sent one
+   when drift exceeds 1% of equity; buys that accompany sells are sent one
    batch later, when the sell proceeds have landed.
 
 ## Layout

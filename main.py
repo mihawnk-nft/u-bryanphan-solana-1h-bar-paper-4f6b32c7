@@ -17,7 +17,7 @@ Strategy
   In a broad downtrend the bot therefore rotates to cash and can beat buy-and-hold
   by losing less; in a broad uptrend it stays invested in the strongest names.
 - Positions are resized toward equal target weights only when they are off by more
-  than 2% of equity, which bounds fee drag. A sell's proceeds never fund a buy in
+  than 1% of equity, which bounds fee drag. A sell's proceeds never fund a buy in
   the same reply, so buys chosen alongside sells are sent on the next batch.
 """
 
@@ -36,7 +36,7 @@ EXPOSURE_AT_MIN = 0.0         # total exposure when the median score is <= -3%
 EXPOSURE_AT_MAX = 0.96        # total exposure when the median score is >= +1%
 MEDIAN_MIN = -0.03
 MEDIAN_MAX = 0.01
-RESIZE_BAND = 0.02            # ignore weight drift under 2% of equity
+RESIZE_BAND = 0.01            # ignore weight drift under 1% of equity
 MAX_SLIPPAGE_BPS = 1000
 
 history = {}                  # symbol -> list of closes (ints), one per batch
